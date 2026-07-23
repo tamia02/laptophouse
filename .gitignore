@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.gstack/
+
+# raw video source footage (unused by the site, kept locally only;
+# also contains an unedited clip with a visible Apple logo)
+/public/video/raw/
